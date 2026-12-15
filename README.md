@@ -1,2 +1,9 @@
-# wait-for-end
-Wait For End — drama stories with shocking endings. Watch episodes by category: Revenge, Romantic, Betrayal, Secrets.
+# Wait For End Stories
+
+Episode drama site: revenge, romantic, betrayal, secrets, emotional and family drama stories.
+
+Live site: https://aurelialuxe.github.io/wait-for-end/
+
+Structure: home, /category/<slug>/, /drama/<drama-title-slug>/, /drama/<slug>/episode-<n>/.
+Videos play directly on the site from assets/videos/ with a download button on every episode.
+Drama data lives in dramas.json so new dramas can be added in the same theme.

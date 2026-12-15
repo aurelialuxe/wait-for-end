@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aurelialuxe.github.io/wait-for-end/sitemap.xml
